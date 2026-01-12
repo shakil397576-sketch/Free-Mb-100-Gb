@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Check Number</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: red;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      text-align: center;
+      background: rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 15px;
+    }
+
+    input {
+      width: 220px;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    button {
+      padding: 12px 30px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      background: black;
+      color: white;
+    }
+
+    button:hover {
+      background: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <input type="tel" placeholder="Enter phone number" id="phone">
+    <br>
+    <button onclick="playMusic()">Check</button>
+  </div>
+
+  <audio id="music">
+    <source src="Htddui.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function playMusic() {
+      const phone = document.getElementById("phone").value;
+      if (phone === "") {
+        alert("Please enter a phone number");
+        return;
+      }
+      document.getElementById("music").play();
+    }
+  </script>
+
+</body>
+</html>
